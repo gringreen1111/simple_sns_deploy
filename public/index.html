@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Snapgram — 사진 공유 SNS</title>
+  <link rel="stylesheet" href="/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📸</text></svg>" />
+</head>
+<body>
+  <header class="topbar">
+    <h1 class="logo">📸 Snapgram</h1>
+    <button id="nickBtn" class="nick" type="button" title="닉네임 변경"></button>
+  </header>
+
+  <main class="wrap">
+    <!-- 업로드 -->
+    <section class="card composer">
+      <label class="drop" id="drop">
+        <input type="file" id="file" accept="image/png,image/jpeg,image/gif,image/webp" hidden />
+        <img id="preview" alt="미리보기" hidden />
+        <div class="drop-hint" id="dropHint">
+          <span class="drop-icon">🖼️</span>
+          <strong>사진을 선택하거나 끌어다 놓으세요</strong>
+          <small>PNG · JPG · GIF · WEBP</small>
+        </div>
+      </label>
+
+      <textarea id="caption" rows="2" maxlength="500" placeholder="문구를 입력하세요..."></textarea>
+
+      <div class="composer-foot">
+        <button type="button" id="clearBtn" class="btn ghost" hidden>취소</button>
+        <button type="button" id="postBtn" class="btn primary" disabled>게시하기</button>
+      </div>
+    </section>
+
+    <div id="feed" class="feed"></div>
+
+    <p id="empty" class="empty" hidden>아직 게시물이 없어요. 첫 사진을 올려보세요! 👆</p>
+  </main>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

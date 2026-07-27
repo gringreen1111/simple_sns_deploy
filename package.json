@@ -1,0 +1,10 @@
+{
+  "name": "snapgram",
+  "version": "1.0.0",
+  "description": "사진 올리고 댓글 다는 간단한 SNS (의존성 0)",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
